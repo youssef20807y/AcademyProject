@@ -1,0 +1,9 @@
+/* Utility styles to support the CertificatesPage-like layout */
+/* Use global animated gradient (same as Trainers) by removing local override */
+.text-primary { color: #60a5fa; }
+.bg-primary { background-color: #3b82f6; }
+.bg-primary\/20 { background-color: rgba(59,130,246,0.2); }
+.btn-primary { background:#3b82f6; color:#fff; padding:.75rem 2rem; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; transition:.2s; border:1px solid rgba(255,255,255,.2); }
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-secondary { background:transparent; color:#fff; padding:.75rem 2rem; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; transition:.2s; border:1px solid rgba(255,255,255,.3); }
+.btn-secondary:hover { background: rgba(255,255,255,.1); }
